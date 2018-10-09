@@ -1,7 +1,7 @@
 ６・共通コンポーネント
 - Select Function 
-  - CARS
-  - SANGEN
+  - CARS:User RoleテーブルのCARS Role Codeに値が設定されていること
+  - SANGEN:User RoleテーブルのSANGEN Role Codeに値が設定されていること
 
 - KAWASAKI KAORU
   - Language 
@@ -62,6 +62,39 @@ CARS機能にメニューを追加し、Admin機能に遷移できる
 - Assign modal
   - Region 
   - Company
+  - Department
   - User
+.Department User Approverが存在すれば、選択可能
+.Department User Approverが存在せず、Company Administratorが存在すれば、Company Administratorを選択可能
+.Company Administratorが存在しなければ、Region Administractorが選択可能。
+.選択肢が、1ユーザーしか存在しない場合、デフォルトで[Send To]に設定
 
 9.マスターデータ管理機能
+「keyword一覧画面」
+- Workflow
+- Views
+- Create
+- Search
+- Admin
+- Mode Code
+- Alias
+- Value(English)
+- Value(Japanase)
+- Region
+
+「keyword新規登録画面」
+- Workflow
+- Views
+- Create
+- Search
+- Admin
+- Status
+
+「keyword詳細画面」
+- Workflow
+- Views
+- Create
+- Search
+- Admin
+- General
+- Work
